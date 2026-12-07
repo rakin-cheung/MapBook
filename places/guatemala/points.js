@@ -1,0 +1,3 @@
+/* 港口點：CPN 2024 年貨運公噸（Guate en Datos 轉載 Informe 2025 表）。 */
+window.MapKitPlace = window.MapKitPlace || {};
+window.MapKitPlace.points = {"year":2024,"unit":"公噸（裝卸合計）","displayedTotal":31107805,"note":"座標為公開約位，不是官方碼頭座標。克薩爾港列含 EPQ、專用碼頭、APM Quetzal 與 Boyas San José（均在埃斯昆特拉）。","items":[{"id":"stc","name":"聖托馬斯德卡斯蒂利亞","nameEn":"Santo Tomás de Castilla","lon":-88.6067,"lat":15.6933,"region":"18","cargo":6756306.0,"coordSource":"公開約位／非官方碼頭座標"},{"id":"barrios","name":"巴里奥斯港","nameEn":"Puerto Barrios","lon":-88.606,"lat":15.733,"region":"18","cargo":5510876.0,"coordSource":"公開約位／非官方碼頭座標"},{"id":"quetzal","name":"克薩爾港（含聖何塞浮筒等）","nameEn":"Puerto Quetzal (incl. Boyas San José)","lon":-90.787,"lat":13.924,"region":"05","cargo":18840623.0,"coordSource":"公開約位／非官方碼頭座標"}]};

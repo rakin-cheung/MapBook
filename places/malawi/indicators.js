@@ -1,0 +1,3 @@
+/* 薄覆蓋。各區人口、面積、地區經濟、產業、農糧、港口都是 null。 */
+window.MapKitPlace = window.MapKitPlace || {};
+window.MapKitPlace.indicators = {"year":2025,"regions":[{"id":"82672581B12520625652479","name":"中部","nameEn":"Central Region","lon":33.821,"lat":-13.6196,"pop":null,"areaKm2":null,"localEcon":null,"goods":null,"cereal":null,"portsCargo":null},{"id":"82672581B71595037145626","name":"南部","nameEn":"Southern Region","lon":35.1587,"lat":-15.4146,"pop":null,"areaKm2":null,"localEcon":null,"goods":null,"cereal":null,"portsCargo":null},{"id":"82672581B33227208107325","name":"北部","nameEn":"Northern Region","lon":33.7437,"lat":-11.1065,"pop":null,"areaKm2":null,"localEcon":null,"goods":null,"cereal":null,"portsCargo":null}],"national":{"note":"全國數字來自世界銀行 WDI，與世界圖相同，只寫摘要，不上色，也不分攤到各區。"}};

@@ -1,0 +1,3 @@
+/* railways */
+window.MapKitPlace = window.MapKitPlace || {};
+window.MapKitPlace.railways = {"source":"Natural Earth 10m Railroads","license":"public domain","note":"已簡化；不畫地鐵／輕軌。","items":[{"id":"rl-22879-0","kind":"main","name":"","coords":[[-70.2756,19.2122],[-70.2661,19.2992]]},{"id":"rl-22880-0","kind":"main","name":"","coords":[[-70.2756,19.2122],[-70.5386,19.2287]]},{"id":"rl-22884-0","kind":"main","name":"","coords":[[-69.6192,19.2236],[-69.9411,19.1778],[-70.2756,19.2122]]},{"id":"rl-22914-0","kind":"main","name":"","coords":[[-72.0403,18.6422],[-72.0997,18.6458],[-72.14,18.5847],[-72.2908,18.5864],[-72.3642,18.5183],[-72.45,18.5383]]}]};

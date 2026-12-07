@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 48">
+  <!-- Sprite of placeholder map icons. Swap later with designer cutouts. -->
+  <symbol id="icon-port" viewBox="0 0 24 24" data-icon="port">
+    <path d="M2.5 15 L5 19.5 H19 L21.5 15 H16.2 L15 10.5 H9 L7.8 15 Z" fill="#0072B2"/>
+    <path d="M9 10.5 V7.5 H15 V10.5 Z" fill="#005A8C"/>
+    <path d="M11.2 7.5 V4.5 H12.8 V7.5 Z" fill="#003F66"/>
+  </symbol>
+  <use href="#icon-port" x="8" y="8" width="24" height="24"/>
+  <symbol id="icon-limestone" viewBox="0 0 24 24" data-icon="limestone">
+    <path d="M4 19.5 H20 L17.2 15.2 H6.8 Z" fill="#E69F00"/>
+    <path d="M6.2 15.2 H17.8 L15.2 11.2 H8.8 Z" fill="#C98900"/>
+    <path d="M8.8 11.2 H15.2 L13.4 7.6 H10.6 Z" fill="#A87200"/>
+  </symbol>
+  <use href="#icon-limestone" x="34" y="8" width="24" height="24"/>
+  <symbol id="icon-coal" viewBox="0 0 24 24" data-icon="coal">
+    <path d="M12 3.2 L20.2 8 L21 14.2 L14.8 20.6 L6.4 19 L3.4 11.8 L7.2 5.4 Z" fill="#2A2A2A"/>
+    <path d="M12 3.2 L11 12.2 L6.4 19" fill="none" stroke="#f0ece4" stroke-width="0.8"/>
+    <path d="M12 3.2 L20.2 8 L11 12.2 Z" fill="#444"/>
+  </symbol>
+  <use href="#icon-coal" x="60" y="8" width="24" height="24"/>
+  <symbol id="icon-iron" viewBox="0 0 24 24" data-icon="iron">
+    <path d="M7 7.2 H17 L21 17.2 H3 Z" fill="#D55E00"/>
+    <path d="M8 7.2 V5.6 H16 V7.2 Z" fill="#B34D00"/>
+  </symbol>
+  <use href="#icon-iron" x="86" y="8" width="24" height="24"/>
+  <symbol id="icon-rice" viewBox="0 0 24 24" data-icon="rice">
+    <path d="M12 22 V8" fill="none" stroke="#046649" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M12 10 Q7.2 8.6 7.6 13 Q10.8 13.2 12 11.2 Z" fill="#009E73"/>
+    <path d="M12 13.2 Q6.4 12.6 7 17 Q10.8 16.4 12 14.4 Z" fill="#009E73"/>
+    <path d="M12 10 Q16.8 8.6 16.4 13 Q13.2 13.2 12 11.2 Z" fill="#14B084"/>
+    <path d="M12 13.2 Q17.6 12.6 17 17 Q13.2 16.4 12 14.4 Z" fill="#14B084"/>
+    <path d="M12 8 Q10.6 6 12 4.2 Q13.4 6 12 8 Z" fill="#00785A"/>
+  </symbol>
+  <use href="#icon-rice" x="112" y="8" width="24" height="24"/>
+  <symbol id="icon-fish" viewBox="0 0 24 24" data-icon="fish">
+    <path d="M3 12 C5.5 6.8 13 6.2 18.5 12 C13 17.8 5.5 17.2 3 12 Z" fill="#56B4E9"/>
+    <path d="M18.2 12 L23 7.2 V16.8 Z" fill="#2C9AD4"/>
+    <circle cx="7.2" cy="11" r="1.15" fill="#12364A"/>
+  </symbol>
+  <use href="#icon-fish" x="138" y="8" width="24" height="24"/>
+  <symbol id="icon-airport-intl" viewBox="0 0 24 24" data-icon="airportIntl">
+    <circle cx="12" cy="12" r="10.2" fill="#F4EDE0"/>
+    <circle cx="12" cy="12" r="9.1" fill="none" stroke="#2A3238" stroke-width="1.2"/>
+    <path d="M12 4.2 L13.1 10.2 L20.5 9.4 L21 11.2 L13.2 13.1 L15.6 19.6 L13.7 20.3 L12 14.6 L10.3 20.3 L8.4 19.6 L10.8 13.1 L3 11.2 L3.5 9.4 L10.9 10.2 Z" fill="#2A3238"/>
+  </symbol>
+  <symbol id="icon-airport-dom" viewBox="0 0 24 24" data-icon="airportDom">
+    <circle cx="12" cy="12" r="9.2" fill="#F4EDE0"/>
+    <path d="M12 5 L12.9 10.4 L19.6 9.8 L20 11.3 L13 13 L15 18.8 L13.3 19.4 L12 14.2 L10.7 19.4 L9 18.8 L11 13 L4 11.3 L4.4 9.8 L11.1 10.4 Z" fill="#4A5560"/>
+  </symbol>
+</svg>
+

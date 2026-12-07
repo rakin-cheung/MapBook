@@ -1,0 +1,3 @@
+/* 薄覆蓋。各區人口、面積、地區經濟、產業、農糧、港口都是 null。 */
+window.MapKitPlace = window.MapKitPlace || {};
+window.MapKitPlace.indicators = {"year":2025,"regions":[{"id":"63332228B45413776644545","name":"納希契凡","nameEn":"Nakhchivan Autonomous Republic","lon":45.5063,"lat":39.3088,"pop":null,"areaKm2":null,"localEcon":null,"goods":null,"cereal":null,"portsCargo":null},{"id":"63332228B70486487350611","name":"亞塞拜然本部","nameEn":"Contiguous Azerbaijan","lon":47.9224,"lat":40.3198,"pop":null,"areaKm2":null,"localEcon":null,"goods":null,"cereal":null,"portsCargo":null}],"national":{"note":"全國數字來自世界銀行 WDI，與世界圖相同，只寫摘要，不上色，也不分攤到各區。"}};

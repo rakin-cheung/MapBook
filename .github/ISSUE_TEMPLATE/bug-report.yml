@@ -1,0 +1,40 @@
+name: 錯誤回報
+description: 操作、顯示、效能或瀏覽器問題
+title: "[錯誤]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: 出問題的網址或頁面
+      placeholder: places/world/index.html?... 
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 重現步驟
+      placeholder: 1. 打開...\n2. 按...\n3. 看到...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你預期應該看到什麼
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: 瀏覽器與作業系統
+      placeholder: Edge 143 / Windows 11
+  - type: textarea
+    id: console
+    attributes:
+      label: Console 錯誤（如有）
+      render: text
+  - type: textarea
+    id: notes
+    attributes:
+      label: 其他補充
+      description: 截圖、效能感覺、是否只在特定模式／議題出現等

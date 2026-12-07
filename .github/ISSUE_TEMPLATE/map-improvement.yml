@@ -1,0 +1,34 @@
+name: 建議／新地圖
+description: 建議改進、補圖層、新增地圖或改變展示方式
+title: "[建議]: "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: scope
+    attributes:
+      label: 建議涉及哪裡
+      placeholder: 世界地圖 / 台灣 / 新增日本 / 引擎互動
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 建議內容
+      description: 想解決什麼問題？為什麼值得做？
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: 可用資料來源（如涉及真實資料）
+      description: 請附來源、年份、授權或使用條款；沒有也可以留空待討論
+  - type: textarea
+    id: sensitivity
+    attributes:
+      label: 敏感地名／邊界考慮（如有）
+      description: 是否涉及爭議邊界、政治地位或不同地區不同叫法？
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 其他做法或取捨
+      description: 是否應該只做薄覆蓋、合併頁、總地圖，或暫緩？

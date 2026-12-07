@@ -1,0 +1,3 @@
+/* 薄覆蓋。各區人口、面積、地區經濟、產業、農糧、港口都是 null。 */
+window.MapKitPlace = window.MapKitPlace || {};
+window.MapKitPlace.indicators = {"year":2024,"regions":[{"id":"NC-LOY","name":"洛亞蒂群島","nameEn":"Îles Loyauté","lon":167.2417,"lat":-20.9386,"pop":null,"areaKm2":null,"localEcon":null,"goods":null,"cereal":null,"portsCargo":null},{"id":"NC-SUD","name":"南部","nameEn":"Sud","lon":166.1755,"lat":-21.8595,"pop":null,"areaKm2":null,"localEcon":null,"goods":null,"cereal":null,"portsCargo":null},{"id":"NC-NOR","name":"北部","nameEn":"Nord","lon":164.9609,"lat":-20.9174,"pop":null,"areaKm2":null,"localEcon":null,"goods":null,"cereal":null,"portsCargo":null}],"national":{"note":"全國數字來自世界銀行 WDI，與世界圖相同，只寫摘要，不上色，也不分攤到各區。"}};

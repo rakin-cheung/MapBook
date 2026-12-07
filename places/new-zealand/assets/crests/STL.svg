@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="南地標誌（字母板）">
+  <rect width="64" height="64" rx="10" fill="#f4efe6"/>
+  <rect x="3" y="3" width="58" height="58" rx="8" fill="none" stroke="#8a7a5c" stroke-width="2"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Noto Sans TC, Source Han Sans, sans-serif" font-size="28" font-weight="600" fill="#3a3224">南</text>
+</svg>

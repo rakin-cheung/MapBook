@@ -1,0 +1,3 @@
+/* 機場點。 */
+window.MapKitPlace = window.MapKitPlace || {};
+window.MapKitPlace.airports = {"source":"OurAirports（不是 AIP）；本版僅列主要民航場，分場旅客量待補。","license":"OurAirports","date":"2026-12-07","items":[{"id":"SJO","name":"胡安·聖瑪麗亞","nameEn":"Juan Santamaría","iata":"SJO","lon":-84.2081,"lat":9.9939,"region":"2","category":"international"},{"id":"LIR","name":"丹尼爾·奧杜韋爾","nameEn":"Daniel Oduber Quirós","iata":"LIR","lon":-85.5444,"lat":10.6,"region":"5","category":"international"},{"id":"PMZ","name":"帕爾馬爾蘇爾","nameEn":"Palmar Sur","iata":"PMZ","lon":-83.4686,"lat":8.951,"region":"6","category":"domestic"},{"id":"LIO","name":"利蒙","nameEn":"Limón","iata":"LIO","lon":-83.022,"lat":9.958,"region":"7","category":"domestic"}]};

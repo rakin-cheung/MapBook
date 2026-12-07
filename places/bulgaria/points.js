@@ -1,0 +1,3 @@
+/* 港口點位與貨運。 */
+window.MapKitPlace = window.MapKitPlace || {};
+window.MapKitPlace.points = {"year":2024,"unit":"公噸（Eurostat mar_go_aa TOTAL，千公噸×1000）","nationalTotal":29523000,"displayedTotal":29522000,"unspecifiedTotal":1000,"note":"全國海港貨運約 29.523 Mt（Eurostat mar_go_aa，2024）。本圖已列瓦爾納、布爾加斯合計約 29.522 Mt；差額為千公噸四捨五入，只在摘要。座標為公開約位，不是官方碼頭測點。","items":[{"id":"port-bgvar","name":"瓦爾納港","nameNative":"Варна","nameEn":"Varna","lon":27.9167,"lat":43.2,"cargo":10983000,"region":"BG331","unlocode":"BGVAR","coordNote":"公開約位，不是官方碼頭座標"},{"id":"port-bgboj","name":"布爾加斯港","nameNative":"Бургас","nameEn":"Burgas","lon":27.4667,"lat":42.4833,"cargo":18539000,"region":"BG341","unlocode":"BGBOJ","coordNote":"公開約位，不是官方碼頭座標"}]};

@@ -1,0 +1,3 @@
+/* 機場：OurAirports 座標；旅客量待補。 */
+window.MapKitPlace = window.MapKitPlace || {};
+window.MapKitPlace.airports = {"year": 2024, "unit": "旅客人次（本版待補官方分場年報）", "items": [{"id": "a-tlv", "name": "本古里安國際機場", "iata": "TLV", "lon": 34.8867, "lat": 32.011398, "region": "IL-M", "pax": null, "coordSource": "OurAirports 座標，不是 AIP", "category": "international"}, {"id": "a-eth", "name": "拉蒙國際機場", "iata": "ETM", "lon": 35.014116, "lat": 29.727009, "region": "IL-D", "pax": null, "coordSource": "OurAirports 座標，不是 AIP", "category": "international"}, {"id": "a-hfa", "name": "海法機場", "iata": "HFA", "lon": 35.043719, "lat": 32.810219, "region": "IL-HA", "pax": null, "coordSource": "OurAirports 座標，不是 AIP", "category": "domestic"}], "note": "旅客量待補。約旦河西岸／加薩機場不列為本圖以色列點。"};

@@ -1,0 +1,3 @@
+/* 賽普勒斯一區。數字是 Eurostat 的 CY000／全國帳，不拆區。 */
+window.MapKitPlace = window.MapKitPlace || {};
+window.MapKitPlace.indicators = {"year":2024,"regions":[{"id":"CY000","name":"政府管治範圍","nameNative":"Kypros","nameEn":"Government-controlled area","lon":32.9711,"lat":34.923,"pop":966365,"areaKm2":null,"grdp":34770.17,"gdpPerCapita":35700,"goods":14,"mfg":5.1,"agri":1.4,"cereal":28030,"portsCargo":8945000}],"national":{"pop":966365,"pop2025":982966,"areaNutsKm2":9253,"grdp":34770.17,"gdpPerCapita":35700,"cereal":28030,"portsCargo":8945000,"wdiPop2025":1370754,"wdiGdpUsd2025":41225787247,"note":"色階用 Eurostat 2024：政府管治範圍人口 966,365（1 月 1 日）、GDP 34,770.17 百萬歐元、人均 35,700 歐元。NUTS 總表面積 9,253 km² 不畫上這一區。世界圖 WDI 不作色階。"}};

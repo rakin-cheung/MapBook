@@ -1,0 +1,3 @@
+/* 港口點位與貨運。 */
+window.MapKitPlace = window.MapKitPlace || {};
+window.MapKitPlace.points = {"year": 2024, "unit": "公噸（NSO 年鑑表 15.15，PAT 國際水路運輸，會計年度 2567／2024）", "nationalTotal": null, "displayedTotal": 117805000, "nationalTeu": 10665000, "note": "本圖已列 PAT 年鑑公開的曼谷港與林查班港貨運（公噸）。拉廊、清盛、清孔等 PAT 港與民營深水港（如馬達浦）未列入該年鑑公噸欄，本版不編造、不攤進各省。無已列港之省為 0，不是無資料。座標為公開約位，不是官方碼頭測點。", "items": [{"id": "th-bkk", "name": "曼谷港", "nameEn": "Bangkok Port", "lon": 100.584, "lat": 13.703, "cargo": 19144000, "region": "10", "unlocode": "THBKK", "coordNote": "公開約位，不是官方碼頭座標"}, {"id": "th-lcb", "name": "林查班港", "nameEn": "Laem Chabang Port", "lon": 100.883, "lat": 13.082, "cargo": 98661000, "region": "20", "unlocode": "THLCH", "coordNote": "公開約位，不是官方碼頭座標"}]};

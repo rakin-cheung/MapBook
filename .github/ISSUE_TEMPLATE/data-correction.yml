@@ -1,0 +1,48 @@
+name: 資料修正
+description: 修正數字、年份、出處、口徑、地名或授權
+title: "[資料修正]: "
+labels: ["data-correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        多謝你幫忙修正。請盡量提供原始來源；只寫「網上睇到」通常不足以修改。
+  - type: input
+    id: place
+    attributes:
+      label: 地圖／地區
+      description: 例如 taiwan、world、places/china，或具體省州市
+      placeholder: taiwan / 高雄市
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: 現在顯示什麼
+      description: 請包括數字、年份、文字或截圖描述
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 應該是什麼
+      description: 如知道正確值、年份或較中性的寫法，請寫在這裡
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 原始來源連結
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: source-detail
+    attributes:
+      label: 來源細節
+      description: 表格名、欄位、發布日期、資料年份、授權條款等
+  - type: textarea
+    id: notes
+    attributes:
+      label: 其他補充
+      description: 口徑差異、敏感地名考慮、為何現有寫法不合適等

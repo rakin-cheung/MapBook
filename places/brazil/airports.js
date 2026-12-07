@@ -1,0 +1,213 @@
+/* 機場：OurAirports 主要場。旅客量待補。 */
+window.MapKitPlace = window.MapKitPlace || {};
+window.MapKitPlace.airports = {
+  "year": null,
+  "unit": "旅客量本版待補",
+  "note": "座標 OurAirports；旅客量待補官方分場年報。",
+  "items": [
+    {
+      "id": "ap-GRU",
+      "name": "聖保羅瓜魯柳斯",
+      "nameEn": "São Paulo/Guarulhos",
+      "iata": "GRU",
+      "lon": -46.469954,
+      "lat": -23.431274,
+      "region": "SP",
+      "passengers": null,
+      "coordSource": "OurAirports，不是 AIP",
+      "category": "international"
+    },
+    {
+      "id": "ap-VCP",
+      "name": "維拉科波斯",
+      "nameEn": "Viracopos",
+      "iata": "VCP",
+      "lon": -47.134502,
+      "lat": -23.007404,
+      "region": "SP",
+      "passengers": null,
+      "coordSource": "OurAirports，不是 AIP",
+      "category": "international"
+    },
+    {
+      "id": "ap-GIG",
+      "name": "里約加利昂",
+      "nameEn": "Rio de Janeiro Galeão",
+      "iata": "GIG",
+      "lon": -43.250557,
+      "lat": -22.809999,
+      "region": "RJ",
+      "passengers": null,
+      "coordSource": "OurAirports，不是 AIP",
+      "category": "international"
+    },
+    {
+      "id": "ap-SDU",
+      "name": "桑托斯杜蒙",
+      "nameEn": "Santos Dumont",
+      "iata": "SDU",
+      "lon": -43.16282,
+      "lat": -22.910397,
+      "region": "RJ",
+      "passengers": null,
+      "coordSource": "OurAirports，不是 AIP",
+      "category": "international"
+    },
+    {
+      "id": "ap-BSB",
+      "name": "巴西利亞",
+      "nameEn": "Brasília JK",
+      "iata": "BSB",
+      "lon": -47.920834,
+      "lat": -15.869167,
+      "region": "DF",
+      "passengers": null,
+      "coordSource": "OurAirports，不是 AIP",
+      "category": "international"
+    },
+    {
+      "id": "ap-CNF",
+      "name": "美景坦credo",
+      "nameEn": "Tancredo Neves",
+      "iata": "CNF",
+      "lon": -43.966928,
+      "lat": -19.63571,
+      "region": "MG",
+      "passengers": null,
+      "coordSource": "OurAirports，不是 AIP",
+      "category": "international"
+    },
+    {
+      "id": "ap-REC",
+      "name": "累西腓",
+      "nameEn": "Recife Guararapes",
+      "iata": "REC",
+      "lon": -34.922961,
+      "lat": -8.12747,
+      "region": "PE",
+      "passengers": null,
+      "coordSource": "OurAirports，不是 AIP",
+      "category": "international"
+    },
+    {
+      "id": "ap-SSA",
+      "name": "薩爾瓦多",
+      "nameEn": "Salvador",
+      "iata": "SSA",
+      "lon": -38.322498,
+      "lat": -12.908611,
+      "region": "BA",
+      "passengers": null,
+      "coordSource": "OurAirports，不是 AIP",
+      "category": "international"
+    },
+    {
+      "id": "ap-FOR",
+      "name": "福塔雷薩",
+      "nameEn": "Fortaleza",
+      "iata": "FOR",
+      "lon": -38.532222,
+      "lat": -3.775833,
+      "region": "CE",
+      "passengers": null,
+      "coordSource": "OurAirports，不是 AIP",
+      "category": "international"
+    },
+    {
+      "id": "ap-POA",
+      "name": "阿雷格里港",
+      "nameEn": "Porto Alegre",
+      "iata": "POA",
+      "lon": -51.167482,
+      "lat": -29.993984,
+      "region": "RS",
+      "passengers": null,
+      "coordSource": "OurAirports，不是 AIP",
+      "category": "international"
+    },
+    {
+      "id": "ap-CWB",
+      "name": "庫里蒂巴",
+      "nameEn": "Curitiba Afonso Pena",
+      "iata": "CWB",
+      "lon": -49.1758,
+      "lat": -25.5285,
+      "region": "PR",
+      "passengers": null,
+      "coordSource": "OurAirports，不是 AIP",
+      "category": "international"
+    },
+    {
+      "id": "ap-BEL",
+      "name": "貝倫",
+      "nameEn": "Belém Val de Cans",
+      "iata": "BEL",
+      "lon": -48.476207,
+      "lat": -1.379279,
+      "region": "PA",
+      "passengers": null,
+      "coordSource": "OurAirports，不是 AIP",
+      "category": "international"
+    },
+    {
+      "id": "ap-MAO",
+      "name": "馬瑙斯",
+      "nameEn": "Manaus Eduardo Gomes",
+      "iata": "MAO",
+      "lon": -60.049702,
+      "lat": -3.03861,
+      "region": "AM",
+      "passengers": null,
+      "coordSource": "OurAirports，不是 AIP",
+      "category": "international"
+    },
+    {
+      "id": "ap-FLN",
+      "name": "弗洛里亞諾波利斯",
+      "nameEn": "Florianópolis",
+      "iata": "FLN",
+      "lon": -48.552502,
+      "lat": -27.670279,
+      "region": "SC",
+      "passengers": null,
+      "coordSource": "OurAirports，不是 AIP",
+      "category": "international"
+    },
+    {
+      "id": "ap-NAT",
+      "name": "納塔爾",
+      "nameEn": "Natal São Gonçalo",
+      "iata": "NAT",
+      "lon": -35.36661,
+      "lat": -5.769822,
+      "region": "RN",
+      "passengers": null,
+      "coordSource": "OurAirports，不是 AIP",
+      "category": "international"
+    },
+    {
+      "id": "ap-GYN",
+      "name": "戈亞尼亞",
+      "nameEn": "Goiânia Santa Genoveva",
+      "iata": "GYN",
+      "lon": -49.220699,
+      "lat": -16.632,
+      "region": "GO",
+      "passengers": null,
+      "coordSource": "OurAirports，不是 AIP",
+      "category": "international"
+    },
+    {
+      "id": "ap-CGB",
+      "name": "庫亞巴",
+      "nameEn": "Cuiabá Marechal Rondon",
+      "iata": "CGB",
+      "lon": -56.116699,
+      "lat": -15.6529,
+      "region": "MT",
+      "passengers": null,
+      "coordSource": "OurAirports，不是 AIP",
+      "category": "international"
+    }
+  ]
+};

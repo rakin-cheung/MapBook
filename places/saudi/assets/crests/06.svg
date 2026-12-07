@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="哈伊勒標誌（字母板）">
+  <rect width="128" height="128" rx="18" fill="#f4efe4"/>
+  <rect x="6" y="6" width="116" height="116" rx="14" fill="none" stroke="#c9b89a" stroke-width="3"/>
+  <text x="64" y="78" text-anchor="middle" font-family="Noto Sans TC, Noto Sans CJK TC, Source Han Sans TC, sans-serif" font-size="64" font-weight="700" fill="#5a4630">哈</text>
+</svg>

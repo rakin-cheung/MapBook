@@ -1,0 +1,3 @@
+/* 冰島全國一區：Eurostat 不發布 NUTS-3 地區 GDP，不把全國數拆成兩區。 */
+window.MapKitPlace = window.MapKitPlace || {};
+window.MapKitPlace.indicators = {"year":2024,"regions":[{"id":"IS","name":"冰島","nameNative":"Ísland","nameEn":"Iceland","lon":-18.5299,"lat":64.9858,"pop":383567,"areaKm2":102679,"density":3.7,"grdp":30651.9,"gdpPerCapita":79290,"goods":26.6,"mfg":9.9,"agri":4,"svc":73.4,"svcPublic":20.7,"cereal":5140,"portsCargo":7223000}],"national":{"pop":383567,"pop2025":389444,"areaKm2":102679,"grdp":30651.9,"gdpPerCapita":79290,"cereal":5140,"portsCargo":7223000,"wdiGdpUsd2025":38582528789,"note":"Eurostat 不發布冰島 NUTS-3 地區 GDP，故全島一區。GDP 30,651.9 百萬歐元、人均 79,290 歐元（2024，官方欄）。人口為 2024-01-01。世界地圖 WDI 2025 約 386 億美元不作色階。"}};

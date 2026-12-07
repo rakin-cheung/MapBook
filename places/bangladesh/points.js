@@ -1,0 +1,3 @@
+/* 港口：SYB 2024 表 7.43。 */
+window.MapKitPlace = window.MapKitPlace || {};
+window.MapKitPlace.points = {"year":2024,"unit":"公噸（BBS Statistical Yearbook 2024 Table 7.43；原表千公噸×1000）","nationalTotal":134111000,"displayedTotal":134111000,"note":"年鑑表只列吉大港與蒙格拉兩港（2023-24）。佩拉（Payra）雖為海港名單，但本表無公噸，不編造、不列入。無已列港之區港口貨運記為 0。座標為公開約位，不是官方碼頭測點。","items":[{"id":"port-bgcgp","name":"吉大港","nameEn":"Chattogram Port","lon":91.812,"lat":22.309,"rt":123243000,"cargo":123243000,"region":"BD-B","unlocode":"BGCGP","coordNote":"公開約位，不是官方碼頭座標"},{"id":"port-bgmdb","name":"蒙格拉港","nameEn":"Mongla Port","lon":89.598,"lat":22.488,"rt":10868000,"cargo":10868000,"region":"BD-D","unlocode":"BGMGL","coordNote":"公開約位，不是官方碼頭座標"}]};

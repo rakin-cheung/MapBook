@@ -1,0 +1,3 @@
+/* 港口點位。噸數為 2023 年政府報道已具名港（經媒體轉載）。 */
+window.MapKitPlace = window.MapKitPlace || {};
+window.MapKitPlace.points = {"year":2023,"unit":"公噸","nationalTotal":181000000,"displayedTotal":98000000,"unallocatedMt":83.0,"note":"已列兩港合計約 98 Mt；全國約 181 Mt；未列／未拆分約 83 Mt 只寫摘要。","items":[{"id":"EG-ALY","name":"亞歷山大港","nameEn":"Alexandria","lon":29.885,"lat":31.183,"region":"EG-ALX","cargo":55000000,"unit":"公噸","unlocode":"EGALY","note":"埃及政府港口績效報道（經 Almal 轉載）2023 年公噸；座標為公開約位，不是官方碼頭座標。"},{"id":"EG-DAM","name":"杜姆亞特港","nameEn":"Damietta","lon":31.763,"lat":31.468,"region":"EG-DT","cargo":43000000,"unit":"公噸","unlocode":"EGDAM","note":"埃及政府港口績效報道（經 Almal 轉載）2023 年公噸；座標為公開約位，不是官方碼頭座標。"}]};

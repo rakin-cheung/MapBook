@@ -1,0 +1,64 @@
+<PAMDataset>
+  <SRS dataAxisToSRSAxisMapping="2,1">GEOGCS["WGS 84",DATUM["WGS_1984",SPHEROID["WGS 84",6378137,298.257223563,AUTHORITY["EPSG","7030"]],AUTHORITY["EPSG","6326"]],PRIMEM["Greenwich",0,AUTHORITY["EPSG","8901"]],UNIT["degree",0.0174532925199433,AUTHORITY["EPSG","9122"]],AXIS["Latitude",NORTH],AXIS["Longitude",EAST],AUTHORITY["EPSG","4326"]]</SRS>
+  <GeoTransform>  9.2333333333144481e+00,  3.3333333333330002e-02,  0.0000000000000000e+00,  4.9166666666670750e+01,  0.0000000000000000e+00, -3.3333333333330002e-02</GeoTransform>
+  <Metadata>
+    <MDI key="AREA_OR_POINT">Area</MDI>
+    <MDI key="TIFFTAG_DATETIME">2012:07:16 10:02:55</MDI>
+    <MDI key="TIFFTAG_RESOLUTIONUNIT">2 (pixels/inch)</MDI>
+    <MDI key="TIFFTAG_SOFTWARE">Adobe Photoshop CS5 Macintosh</MDI>
+    <MDI key="TIFFTAG_XRESOLUTION">342.85699</MDI>
+    <MDI key="TIFFTAG_YRESOLUTION">342.85699</MDI>
+  </Metadata>
+  <Metadata domain="xml:XMP" format="xml">
+    <?xpacket begin="&#xFEFF;" id="W5M0MpCehiHzreSzNTczkc9d"?>
+    <x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 5.0-c060 61.134777, 2010/02/12-17:32:00        ">
+      <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+        <rdf:Description rdf:about="" xmlns:xmp="http://ns.adobe.com/xap/1.0/">
+          <xmp:CreatorTool>Adobe Photoshop CS3 Macintosh</xmp:CreatorTool>
+          <xmp:ModifyDate>2012-07-16T10:02:55-04:00</xmp:ModifyDate>
+          <xmp:CreateDate>2010-12-17T01:34:54-05:00</xmp:CreateDate>
+          <xmp:MetadataDate>2012-07-16T10:02:55-04:00</xmp:MetadataDate>
+        </rdf:Description>
+        <rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/">
+          <dc:format>image/tiff</dc:format>
+        </rdf:Description>
+        <rdf:Description rdf:about="" xmlns:photoshop="http://ns.adobe.com/photoshop/1.0/">
+          <photoshop:ColorMode>1</photoshop:ColorMode>
+          <photoshop:DocumentAncestors>
+            <rdf:Bag>
+              <rdf:li>uuid:D41B0AE39601DE118212F0B00F65ED0F</rdf:li>
+              <rdf:li>xmp.did:01801174072068118C14990B3517D61A</rdf:li>
+              <rdf:li>xmp.did:F77F117407206811822AB659D99D640B</rdf:li>
+            </rdf:Bag>
+          </photoshop:DocumentAncestors>
+        </rdf:Description>
+        <rdf:Description rdf:about="" xmlns:xmpRights="http://ns.adobe.com/xap/1.0/rights/">
+          <xmpRights:Marked>False</xmpRights:Marked>
+        </rdf:Description>
+        <rdf:Description rdf:about="" xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/" xmlns:stEvt="http://ns.adobe.com/xap/1.0/sType/ResourceEvent#">
+          <xmpMM:InstanceID>xmp.iid:D6133E4B12206811A613E1C620DEFAD3</xmpMM:InstanceID>
+          <xmpMM:DocumentID>xmp.did:6425ABFE10206811A613E1C620DEFAD3</xmpMM:DocumentID>
+          <xmpMM:OriginalDocumentID>xmp.did:6425ABFE10206811A613E1C620DEFAD3</xmpMM:OriginalDocumentID>
+          <xmpMM:History>
+            <rdf:Seq>
+              <rdf:li rdf:parseType="Resource">
+                <stEvt:action>created</stEvt:action>
+                <stEvt:instanceID>xmp.iid:6425ABFE10206811A613E1C620DEFAD3</stEvt:instanceID>
+                <stEvt:when>2010-12-17T01:34:54-05:00</stEvt:when>
+                <stEvt:softwareAgent>Adobe Photoshop CS5 Macintosh</stEvt:softwareAgent>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <stEvt:action>saved</stEvt:action>
+                <stEvt:instanceID>xmp.iid:D6133E4B12206811A613E1C620DEFAD3</stEvt:instanceID>
+                <stEvt:when>2012-07-16T10:02:55-04:00</stEvt:when>
+                <stEvt:softwareAgent>Adobe Photoshop CS5 Macintosh</stEvt:softwareAgent>
+                <stEvt:changed>/</stEvt:changed>
+              </rdf:li>
+            </rdf:Seq>
+          </xmpMM:History>
+        </rdf:Description>
+      </rdf:RDF>
+    </x:xmpmeta>
+    <?xpacket end="w"?>
+  </Metadata>
+</PAMDataset>

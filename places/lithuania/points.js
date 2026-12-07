@@ -1,0 +1,3 @@
+/* 港口點：Eurostat mar_go_aa 2024。 */
+window.MapKitPlace = window.MapKitPlace || {};
+window.MapKitPlace.points = {"year":2024,"unit":"公噸（海港裝卸毛重）","quality":"official","cadence":"yearly","note":"Eurostat mar_go_aa 2024 TOTAL。克萊佩達（LTKLJ）30.564 Mt、布廷格油碼頭（LTBOT）8.928 Mt，皆歸克萊佩達縣；其餘縣為 0。全國合計 39.493 Mt。港務局年報口徑（約 35.5 Mt）不同，本圖用 Eurostat。座標為公開港區位置，不是官方地籍點。","items":[{"id":"p-klajpeda","name":"克萊佩達港","nameNative":"Klaipėdos uostas","lon":21.15,"lat":55.7,"region":"LT023","cargo":30564000,"cargoYear":2024,"kind":"seaport","coordSource":"公開港區位置（非官方地籍）"},{"id":"p-butinge","name":"布廷格油碼頭","nameNative":"Būtingės terminalas","lon":21.116,"lat":56.047,"region":"LT023","cargo":8928000,"cargoYear":2024,"kind":"seaport","coordSource":"公開碼頭位置（非官方地籍）"}]};

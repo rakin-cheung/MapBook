@@ -1,0 +1,56 @@
+MapBook licensing
+=================
+
+Copyright (c) 2026 RakinCYF and contributors
+
+IMPORTANT: MapBook's open-source license covers ONLY the project's
+architecture and functionality. It does not cover map content.
+
+1. What is open source: MIT License
+   --------------------------------
+   The following are licensed under the MIT License (full text in
+   LICENSES/MIT.txt):
+
+   - the map engine (js/map-kit.js) and shared browser code
+   - the catalog/home experience (js/atlas-home.js, css/)
+   - the build, checking, and generation tools (tools/)
+   - the project structure itself: the "one map = one folder" architecture,
+     data contracts, and page scaffolding
+
+   You may use, copy, modify, and redistribute these parts — including
+   commercially — provided you keep the copyright notice and license text.
+
+2. What is NOT covered: map content
+   --------------------------------
+   The contents of places/ — statistics, boundaries, names, descriptions,
+   images, flags, emblems, terrain data, and any fictional-world material —
+   are NOT licensed by this project and NOT covered by the MIT License.
+
+   - Real-world data comes from external sources (statistical agencies,
+     Natural Earth, World Bank, OpenStreetMap, geoBoundaries, Wikimedia,
+     and others). It remains subject to each upstream license. The project
+     authors do not own it and cannot grant rights in it.
+   - Fictional-world content may derive from novels, games, or other
+     copyrighted works. Rights in those worlds, names, and settings remain
+     with their original owners. Nothing here grants permission to reuse
+     them.
+   - Even where compilation or editorial work is original to this project,
+     no blanket reuse license is granted for content. Share links to the
+     site freely; copying or republishing the content itself requires
+     checking the upstream licenses and, where applicable, the original
+     rights holders.
+
+   Per-map sources.js, credits, and ATTRIBUTION.md files describe the
+   origin of each item. Those notices take precedence.
+
+3. Using the architecture for your own project
+   -------------------------------------------
+   The intended reuse is: take the engine, tools, and folder architecture
+   (MIT), then fill it with YOUR OWN data or data you have verified the
+   license for. That is the combination this project encourages.
+
+Recommended attribution when reusing the MIT-licensed parts:
+
+    MapBook by RakinCYF and contributors
+    https://github.com/rakin-cheung/MapBook
+    Engine and architecture: MIT License

@@ -1,0 +1,11 @@
+{
+  "file": "assets/relief.png",
+  "source": "Natural Earth, 50m Shaded Relief (SR_50M)",
+  "license": "public domain",
+  "url": "https://www.naturalearthdata.com/downloads/50m-raster-data/50m-shaded-relief/",
+  "lonMin": 124.09999999996964,
+  "lonMax": 132.46666666663546,
+  "latMin": 32.50000000000575,
+  "latMax": 39.033333333338426,
+  "note": "已裁切並略為暖色，僅作淡底；與地方設定中的等距經緯投影對齊。"
+}

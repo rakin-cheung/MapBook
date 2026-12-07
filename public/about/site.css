@@ -1,0 +1,75 @@
+:root {
+  color-scheme: dark;
+  --bg: #101719;
+  --panel: #1a2427;
+  --panel2: #223033;
+  --ink: #f1e7d2;
+  --muted: #b8aa8d;
+  --gold: #d8b76a;
+  --gold2: #8e7441;
+  --line: rgba(216, 183, 106, 0.24);
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: "Noto Serif TC", "PMingLiU", "Microsoft JhengHei", Georgia, serif;
+  line-height: 1.75;
+  background:
+    radial-gradient(900px 420px at 50% -80px, rgba(79, 128, 136, 0.28), transparent 70%),
+    linear-gradient(#101719, #0b1113 70%);
+}
+a { color: #ecd08d; }
+a:hover { color: #ffe2a3; }
+.hero, main, footer { width: min(920px, calc(100% - 32px)); margin: 0 auto; }
+.hero { padding: 28px 0 18px; }
+.top { display: flex; justify-content: space-between; gap: 16px; font-size: 0.92rem; }
+.top a { text-decoration: none; }
+.kicker { margin: 56px 0 0; color: var(--gold); letter-spacing: 0.32em; text-transform: uppercase; font-size: 0.75rem; }
+h1 { margin: 4px 0 10px; font-size: clamp(2rem, 5vw, 3.8rem); line-height: 1.15; letter-spacing: 0.08em; }
+.lead { max-width: 46rem; color: var(--muted); font-size: 1.05rem; }
+main { padding: 16px 0 32px; }
+section {
+  margin: 18px 0;
+  padding: 22px 24px;
+  background: linear-gradient(180deg, rgba(34, 48, 51, 0.92), rgba(26, 36, 39, 0.94));
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.24);
+}
+h2 { margin: 0 0 10px; color: #f5d98e; font-size: 1.22rem; letter-spacing: 0.08em; }
+p { margin: 0.65em 0; }
+ul { margin: 0.5em 0 0.5em 1.3em; padding: 0; }
+li { margin: 0.35em 0; }
+pre {
+  overflow-x: auto;
+  padding: 12px 14px;
+  background: #0c1214;
+  border: 1px solid rgba(216, 183, 106, 0.18);
+  border-radius: 4px;
+  color: #f4dfaa;
+}
+code { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 0.92em; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.button {
+  display: inline-block;
+  padding: 8px 14px;
+  color: #1b160d;
+  background: var(--gold);
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 700;
+}
+.button:hover { background: #f0cf7f; color: #1b160d; }
+.button.secondary {
+  color: #f4dfaa;
+  background: transparent;
+  border: 1px solid var(--gold2);
+}
+.button.secondary:hover { border-color: var(--gold); color: #ffe2a3; }
+footer { padding: 20px 0 42px; color: var(--muted); font-size: 0.86rem; }
+@media (max-width: 620px) {
+  .kicker { margin-top: 34px; }
+  section { padding: 18px 16px; }
+}

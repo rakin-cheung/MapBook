@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="米桑標誌（字母板）">
+  <rect width="128" height="128" rx="18" fill="#f4efe6"/>
+  <rect x="8" y="8" width="112" height="112" rx="12" fill="none" stroke="#c4b8a4" stroke-width="2"/>
+  <text x="64" y="76" text-anchor="middle" font-family="Noto Sans TC, Noto Sans CJK TC, sans-serif" font-size="52" font-weight="600" fill="#5a4a3a">米</text>
+</svg>

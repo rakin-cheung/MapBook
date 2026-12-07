@@ -1,0 +1,3 @@
+/* 民航機場：主要場站；座標 OurAirports。 */
+window.MapKitPlace = window.MapKitPlace || {};
+window.MapKitPlace.airports = {"year":null,"unit":"旅客量本版待補","note":"座標 OurAirports；分場全年旅客量待補。","items":[{"id":"ap-GUA","name":"瓜地馬拉城拉奧羅拉國際機場","nameEn":"La Aurora International Airport","iata":"GUA","lon":-90.5277,"lat":14.5833,"region":"01","passengers":null,"coordSource":"OurAirports，不是 AIP","category":"international"},{"id":"ap-FRS","name":"弗洛雷斯／世界瑪雅機場","nameEn":"Mundo Maya International Airport (Flores)","iata":"FRS","lon":-89.8664,"lat":16.9138,"region":"17","passengers":null,"coordSource":"OurAirports，不是 AIP","category":"domestic"}]};

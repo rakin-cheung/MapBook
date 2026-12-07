@@ -1,0 +1,3 @@
+/* 港口點：USACE／USDOT 2023 噸數；座標公開約位。 */
+window.MapKitPlace = window.MapKitPlace || {};
+window.MapKitPlace.points = {"year":2023,"unit":"公噸（由 USACE 短噸 ×0.90718474）","nationalTotal":17103165,"displayedTotal":10610327,"note":"已列聖胡安、蓬塞。其餘港與全島殘差只寫摘要，不攤入市鎮。Mayagüez 等未入本套噸數表者記 0。","items":[{"id":"pr-sju","name":"聖胡安港","nameEn":"Port of San Juan","lon":-66.105,"lat":18.46,"region":"72127","unlocode":"PRSJU","cargo":9481827,"cargoNote":"USACE／USDOT Multimodal Freight Network 表 CY2023 短噸改公噸；座標為公開約位，不是官方碼頭座標。"},{"id":"pr-pse","name":"蓬塞港","nameEn":"Port of Ponce","lon":-66.623,"lat":17.97,"region":"72113","unlocode":"PRPSE","cargo":1128500,"cargoNote":"USACE／USDOT Multimodal Freight Network 表 CY2023 短噸改公噸；座標為公開約位，不是官方碼頭座標。"}]};

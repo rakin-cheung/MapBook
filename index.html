@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MapBook 地圖冊</title>
+  <link rel="icon" href="data:,">
+  <!-- 地圖目錄：整頁是一張地圖，只放連結，不載入任何地方包。
+       每張地圖住在 places/<id>/（頁面 index.html、資料、目錄條目都在裡面）。新增或刪除地圖後跑 node tools/build-catalog.js，
+       它會重寫 js/catalog-data.js 和下面 <noscript> 的連結清單。規則見 docs/agents/contracts.md〈頁面與命名〉。 -->
+  <link rel="stylesheet" href="css/map-kit.css">
+  <link rel="stylesheet" href="css/skins.css">
+  <link rel="stylesheet" href="css/atlas-home.css">
+</head>
+<body>
+  <div id="app" class="home is-intro">
+    <noscript>
+      <div class="hud home-noscript">
+        <h1>MapBook 地圖冊</h1>
+        <p>這個目錄需要 JavaScript。直接打開地圖：</p>
+        <!-- catalog:links -->
+        <a href="places/world/index.html">世界地圖（總地圖）</a>
+        <a href="places/china/index.html">中國（大陸 31 省級政區）</a>
+        <a href="places/korea/index.html">韓國（大韓民國）</a>
+        <a href="places/taiwan/index.html">臺灣（本島、澎湖、金門、馬祖）</a>
+        <a href="places/japan/index.html">日本（47 都道府縣）</a>
+        <a href="places/hongkong/index.html">香港（18 個區議會分區）</a>
+        <a href="places/mongolia/index.html">蒙古國（22 個一級行政區）</a>
+        <a href="places/vietnam/index.html">越南（34 省級（2025-07 併省後））</a>
+        <a href="places/philippines/index.html">菲律賓（18 區（含 NIR、NCR、BARMM））</a>
+        <a href="places/singapore/index.html">新加坡（55 個規劃區）</a>
+        <a href="places/thailand/index.html">泰國（76 府與曼谷共 77 單位）</a>
+        <a href="places/indonesia/index.html">印尼（現行 38 省）</a>
+        <a href="places/malaysia/index.html">馬來西亞（13 州與 3 個聯邦直轄區）</a>
+        <a href="places/cambodia/index.html">柬埔寨（25 個一級行政區）</a>
+        <a href="places/laos/index.html">寮國（18 個一級行政區）</a>
+        <a href="places/timor-leste/index.html">東帝汶（13 個一級行政區）</a>
+        <a href="places/brunei/index.html">汶萊（4 個一級行政區）</a>
+        <a href="places/myanmar/index.html">緬甸（14 個一級行政區）</a>
+        <a href="places/france/index.html">法國（本土與科西嘉 13 大區）</a>
+        <a href="places/uk/index.html">英國（聯合王國 12 個 ITL1）</a>
+        <a href="places/ireland/index.html">愛爾蘭（共和國 8 個 NUTS 3）</a>
+        <a href="places/germany/index.html">德國（16 個聯邦州）</a>
+        <a href="places/netherlands/index.html">荷蘭（歐洲荷蘭 12 省）</a>
+        <a href="places/poland/index.html">波蘭（16 個省（województwa））</a>
+        <a href="places/belgium/index.html">比利時（10 省＋布魯塞爾首都區）</a>
+        <a href="places/switzerland/index.html">瑞士（26 州（Kantone））</a>
+        <a href="places/austria/index.html">奧地利（9 邦（Bundesländer））</a>
+        <a href="places/russia/index.html">俄羅斯（84 個聯邦主體（全境））</a>
+        <a href="places/italy/index.html">義大利（20 個大區）</a>
+        <a href="places/sweden/index.html">瑞典（21 個縣（län））</a>
+        <a href="places/norway/index.html">挪威（11 個縣（2020–2023 縣制））</a>
+        <a href="places/denmark/index.html">丹麥（5 個大區（regioner））</a>
+        <a href="places/czechia/index.html">捷克（14 縣（kraje）含布拉格）</a>
+        <a href="places/romania/index.html">羅馬尼亞（41 縣 + 布加勒斯特（NUTS-3））</a>
+        <a href="places/finland/index.html">芬蘭（19 個省（maakunta））</a>
+        <a href="places/hungary/index.html">匈牙利（20 個 NUTS-3（布達佩斯＋19 縣／vármegye））</a>
+        <a href="places/slovakia/index.html">斯洛伐克（8 個 NUTS-3（kraje／省））</a>
+        <a href="places/spain/index.html">西班牙（17 自治區＋休達、梅利利亞）</a>
+        <a href="places/portugal/index.html">葡萄牙（9 個 NUTS-2（NUTS 2024））</a>
+        <a href="places/greece/index.html">希臘（13 個大區（periféreies／NUTS-2））</a>
+        <a href="places/ukraine/index.html">烏克蘭（27 個單位（克里米亞＋24 州＋基輔市＋塞瓦斯托波爾））</a>
+        <a href="places/bulgaria/index.html">保加利亞（28 個州（oblast／NUTS-3））</a>
+        <a href="places/turkey/index.html">土耳其（81 省（含歐洲土耳其與安納托利亞））</a>
+        <a href="places/croatia/index.html">克羅地亞（21 個 NUTS-3（20 縣＋薩格勒布市））</a>
+        <a href="places/luxembourg/index.html">盧森堡（12 州（cantons；LAU-1））</a>
+        <a href="places/serbia/index.html">塞爾維亞（4 個 NUTS-2（SORS／Eurostat 2024））</a>
+        <a href="places/lithuania/index.html">立陶宛（10 個 NUTS-3（apskritys／縣））</a>
+        <a href="places/belarus/index.html">白俄羅斯（6 州＋明斯克市（Belstat））</a>
+        <a href="places/slovenia/index.html">斯洛維尼亞（12 個統計區（NUTS-3））</a>
+        <a href="places/latvia/index.html">拉脫維亞（5 個 NUTS-3）</a>
+        <a href="places/estonia/index.html">愛沙尼亞（5 個 NUTS-3）</a>
+        <a href="places/iceland/index.html">冰島（全國一區）</a>
+        <a href="places/albania/index.html">阿爾巴尼亞（12 個一級行政區）</a>
+        <a href="places/bosnia/index.html">波士尼亞與赫塞哥維納（3 個一級行政區）</a>
+        <a href="places/north-macedonia/index.html">北馬其頓（84 個一級行政區）</a>
+        <a href="places/montenegro/index.html">蒙特內哥羅（23 個一級行政區）</a>
+        <a href="places/georgia/index.html">喬治亞（12 個一級行政區）</a>
+        <a href="places/moldova/index.html">摩爾多瓦（37 個一級行政區）</a>
+        <a href="places/armenia/index.html">亞美尼亞（11 個一級行政區）</a>
+        <a href="places/azerbaijan/index.html">亞塞拜然（2 個一級行政區）</a>
+        <a href="places/kosovo/index.html">科索沃（7 個一級行政區）</a>
+        <a href="places/cyprus/index.html">賽普勒斯（政府管治範圍一區）</a>
+        <a href="places/india/index.html">印度（28 邦＋8 中央直轄區）</a>
+        <a href="places/pakistan/index.html">巴基斯坦（4 省＋伊斯蘭堡（普查／HIES 單位））</a>
+        <a href="places/bangladesh/index.html">孟加拉（8 個行政區（বিভাগ））</a>
+        <a href="places/sri-lanka/index.html">斯里蘭卡（9 省（පළාත／மாகாணம்））</a>
+        <a href="places/nepal/index.html">尼泊爾（7 個一級行政區）</a>
+        <a href="places/bhutan/index.html">不丹（20 個一級行政區）</a>
+        <a href="places/afghanistan/index.html">阿富汗（34 個一級行政區）</a>
+        <a href="places/kazakhstan/index.html">哈薩克（17 州＋3 共和國級市）</a>
+        <a href="places/uzbekistan/index.html">烏茲別克（12 州＋卡拉卡爾帕克＋塔什干市）</a>
+        <a href="places/kyrgyzstan/index.html">吉爾吉斯（7 個一級行政區）</a>
+        <a href="places/tajikistan/index.html">塔吉克（5 個一級行政區）</a>
+        <a href="places/turkmenistan/index.html">土庫曼（5 個一級行政區）</a>
+        <a href="places/saudi/index.html">沙烏地阿拉伯（13 行政區）</a>
+        <a href="places/iraq/index.html">伊拉克（18 省）</a>
+        <a href="places/kuwait/index.html">科威特（6 省）</a>
+        <a href="places/qatar/index.html">卡達（8 市）</a>
+        <a href="places/israel/index.html">以色列（6 個 CBS 統計區）</a>
+        <a href="places/uae/index.html">阿聯酋（7 酋長國）</a>
+        <a href="places/oman/index.html">阿曼（11 省）</a>
+        <a href="places/iran/index.html">伊朗（31 省）</a>
+        <a href="places/jordan/index.html">約旦（12 個一級行政區）</a>
+        <a href="places/lebanon/index.html">黎巴嫩（9 個一級行政區）</a>
+        <a href="places/syria/index.html">敘利亞（14 個一級行政區）</a>
+        <a href="places/palestine/index.html">巴勒斯坦（2 個一級行政區）</a>
+        <a href="places/yemen/index.html">葉門（22 個一級行政區）</a>
+        <a href="places/us/index.html">美國（50 州＋華盛頓特區）</a>
+        <a href="places/canada/index.html">加拿大（10 省＋3 地區）</a>
+        <a href="places/mexico/index.html">墨西哥（31 州＋墨西哥城）</a>
+        <a href="places/puerto-rico/index.html">波多黎各（78 市鎮（municipios））</a>
+        <a href="places/dominican-republic/index.html">多明尼加（10 規劃區）</a>
+        <a href="places/guatemala/index.html">瓜地馬拉（22 省（departamentos））</a>
+        <a href="places/cuba/index.html">古巴（15 省＋青年島特別市）</a>
+        <a href="places/costa-rica/index.html">哥斯大黎加（7 省（provincias））</a>
+        <a href="places/panama/index.html">巴拿馬（13 個一級行政區）</a>
+        <a href="places/honduras/index.html">宏都拉斯（18 個一級行政區）</a>
+        <a href="places/el-salvador/index.html">薩爾瓦多（14 個一級行政區）</a>
+        <a href="places/nicaragua/index.html">尼加拉瓜（17 個一級行政區）</a>
+        <a href="places/belize/index.html">貝里斯（6 個一級行政區）</a>
+        <a href="places/haiti/index.html">海地（10 個一級行政區）</a>
+        <a href="places/jamaica/index.html">牙買加（14 個一級行政區）</a>
+        <a href="places/bahamas/index.html">巴哈馬（32 個一級行政區）</a>
+        <a href="places/trinidad-and-tobago/index.html">千里達及托巴哥（14 個一級行政區）</a>
+        <a href="places/greenland/index.html">格陵蘭（6 個一級行政區）</a>
+        <a href="places/brazil/index.html">巴西（26 州＋聯邦區）</a>
+        <a href="places/argentina/index.html">阿根廷（23 省＋CABA）</a>
+        <a href="places/colombia/index.html">哥倫比亞（32 省＋波哥大）</a>
+        <a href="places/ecuador/index.html">厄瓜多爾（24 省（含加拉巴戈斯））</a>
+        <a href="places/peru/index.html">秘魯（26 單位（部門＋卡亞俄；利馬拆省））</a>
+        <a href="places/chile/index.html">智利（16 大區）</a>
+        <a href="places/venezuela/index.html">委內瑞拉（23 州＋首都區＋聯邦屬地）</a>
+        <a href="places/bolivia/index.html">玻利維亞（9 個一級行政區）</a>
+        <a href="places/paraguay/index.html">巴拉圭（18 個一級行政區）</a>
+        <a href="places/uruguay/index.html">烏拉圭（19 個一級行政區）</a>
+        <a href="places/suriname/index.html">蘇利南（10 個一級行政區）</a>
+        <a href="places/guyana/index.html">圭亞那（10 個一級行政區）</a>
+        <a href="places/australia/index.html">澳洲（6 州＋北領地＋首都領地）</a>
+        <a href="places/new-zealand/index.html">紐西蘭（15 個區域帳戶單位）</a>
+        <a href="places/papua-new-guinea/index.html">巴布亞紐幾內亞（22 個一級行政區）</a>
+        <a href="places/fiji/index.html">斐濟（4 個一級行政區）</a>
+        <a href="places/solomon-islands/index.html">索羅門群島（10 個一級行政區）</a>
+        <a href="places/vanuatu/index.html">萬那杜（6 個一級行政區）</a>
+        <a href="places/new-caledonia/index.html">新喀里多尼亞（3 個一級行政區）</a>
+        <a href="places/south-africa/index.html">南非（9 省（Stats SA））</a>
+        <a href="places/egypt/index.html">埃及（27 省（MPED 地區帳戶））</a>
+        <a href="places/morocco/index.html">摩洛哥（12 區（HCP 2015 建制））</a>
+        <a href="places/algeria/index.html">阿爾及利亞（48 省（wilaya））</a>
+        <a href="places/kenya/index.html">肯亞（47 縣（KNBS GCP））</a>
+        <a href="places/nigeria/index.html">奈及利亞（36 州＋FCT）</a>
+        <a href="places/ghana/index.html">迦納（16 區（2018/19 改制；GSS 2021 PHC））</a>
+        <a href="places/ethiopia/index.html">衣索比亞（14 區（ESS 2025 人口／COD ADM1））</a>
+        <a href="places/angola/index.html">安哥拉（18 省（INE 帳戶建制））</a>
+        <a href="places/cote-divoire/index.html">象牙海岸（14 區（2011 改制；RGPH 2021））</a>
+        <a href="places/congo-drc/index.html">剛果民主共和國（26 省（2015 改制；INS 2019 人口／面積））</a>
+        <a href="places/tunisia/index.html">突尼西亞（24 個一級行政區）</a>
+        <a href="places/djibouti/index.html">吉布地（6 個一級行政區）</a>
+        <a href="places/tanzania/index.html">坦尚尼亞（31 個一級行政區）</a>
+        <a href="places/uganda/index.html">烏干達（4 個一級行政區）</a>
+        <a href="places/mozambique/index.html">莫三比克（11 個一級行政區）</a>
+        <a href="places/madagascar/index.html">馬達加斯加（22 個一級行政區）</a>
+        <a href="places/cameroon/index.html">喀麥隆（10 個一級行政區）</a>
+        <a href="places/niger/index.html">尼日（8 個一級行政區）</a>
+        <a href="places/mali/index.html">馬利共和國（9 個一級行政區）</a>
+        <a href="places/burkina-faso/index.html">布基納法索（13 個一級行政區）</a>
+        <a href="places/malawi/index.html">馬拉威（3 個一級行政區）</a>
+        <a href="places/zambia/index.html">尚比亞（10 個一級行政區）</a>
+        <a href="places/chad/index.html">查德（23 個一級行政區）</a>
+        <a href="places/senegal/index.html">塞內加爾（14 個一級行政區）</a>
+        <a href="places/zimbabwe/index.html">辛巴威（10 個一級行政區）</a>
+        <a href="places/guinea/index.html">幾內亞（8 個一級行政區）</a>
+        <a href="places/benin/index.html">貝南（12 個一級行政區）</a>
+        <a href="places/rwanda/index.html">盧旺達（5 個一級行政區）</a>
+        <a href="places/burundi/index.html">蒲隆地（18 個一級行政區）</a>
+        <a href="places/sierra-leone/index.html">獅子山（4 個一級行政區）</a>
+        <a href="places/togo/index.html">多哥（5 個一級行政區）</a>
+        <a href="places/congo-republic/index.html">剛果共和國（12 個一級行政區）</a>
+        <a href="places/liberia/index.html">賴比瑞亞（15 個一級行政區）</a>
+        <a href="places/central-african-republic/index.html">中非（17 個一級行政區）</a>
+        <a href="places/mauritania/index.html">茅利塔尼亞（13 個一級行政區）</a>
+        <a href="places/eritrea/index.html">厄利垂亞（6 個一級行政區）</a>
+        <a href="places/namibia/index.html">納米比亞（13 個一級行政區）</a>
+        <a href="places/gambia/index.html">甘比亞（8 個一級行政區）</a>
+        <a href="places/gabon/index.html">加彭（9 個一級行政區）</a>
+        <a href="places/botswana/index.html">波札那（10 個一級行政區）</a>
+        <a href="places/lesotho/index.html">賴索托（10 個一級行政區）</a>
+        <a href="places/guinea-bissau/index.html">幾內亞比索（9 個一級行政區）</a>
+        <a href="places/equatorial-guinea/index.html">赤道幾內亞（7 個一級行政區）</a>
+        <a href="places/eswatini/index.html">史瓦帝尼（4 個一級行政區）</a>
+        <a href="places/libya/index.html">利比亞（22 個一級行政區）</a>
+        <a href="places/sudan/index.html">蘇丹（19 個一級行政區）</a>
+        <a href="places/south-sudan/index.html">南蘇丹（10 個一級行政區）</a>
+        <a href="places/somalia/index.html">索馬利亞（13 個一級行政區）</a>
+        <a href="places/demo-fantasy/index.html">帕拉迪島・三重城牆（最小範本）</a>
+        <!-- /catalog:links -->
+      </div>
+    </noscript>
+  </div>
+  <script src="js/skins.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/catalog-data.js"></script>
+  <script src="js/atlas-home.js"></script>
+</body>
+</html>
