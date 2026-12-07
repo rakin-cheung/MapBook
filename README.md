@@ -1,3 +1,5 @@
+**繁體中文** | [English](README.en.md)
+
 # MapBook（地圖冊）：零依賴分層互動地圖引擎（HTML + SVG）
 
 純靜態前端的分層互動地圖集與地圖引擎（不依賴 MapLibre、Mapbox 或 Three.js），直接在瀏覽器打開 `index.html`（`file://` 或任何靜態伺服器）即可瀏覽與互動。
