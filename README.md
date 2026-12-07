@@ -106,21 +106,17 @@ MapBook/
 
 ---
 
-## 免費架設公開網站
+## 靜態部署
 
-本專案已提供 `tools/build-site.js` 與 GitHub Actions Workflow，可直接部署至免費靜態託管平台（完整說明見 [`docs/publishing/README.md`](docs/publishing/README.md)）：
+專案為純靜態網頁，可使用 `tools/build-site.js` 只輸出公開檔案至 `dist/`：
 
-### 選項 A：Cloudflare Pages（推薦，支援 Private Repo）
-不想公開原始碼或 Git 歷史時，直接將私人 repo 連結至 Cloudflare Pages：
-- **Build command**：`node tools/build-catalog.js && node tools/build-site.js`
-- **Build output directory**：`dist`
-- 第一次部署取得網址後，於環境變數新增 `SITE_URL=https://你的正式域名` 並重新部署，即可產生正確的 sitemap 與安全標頭（`public/_headers`）。
+```bash
+node tools/build-catalog.js
+node tools/build-site.js --site-url "https://example.com"
+```
 
-### 選項 B：GitHub Pages（已內建自動化 Workflow）
-專案已包含 [`.github/workflows/pages.yml`](.github/workflows/pages.yml)：
-1. 若要避免舊 commit 暴露個人信箱，建議新建一個只含目前乾淨快照的 Public Repo（勿直接把含私人歷史的 repo 轉為 Public）。
-2. 到 GitHub Repo 的 **Settings → Pages → Build and deployment / Source** 選擇 **GitHub Actions**。
-3. 推送至 `main` 分支即自動執行驗證、建置 `dist/` 並上線。
+- **GitHub Pages**：已內建 [`.github/workflows/pages.yml`](.github/workflows/pages.yml)，於 Repo **Settings → Pages** 將 Source 設為 **GitHub Actions** 即可自動建置與部署。
+- **Cloudflare Pages／其他靜態託管**：Build command 設為 `node tools/build-catalog.js && node tools/build-site.js`，Output directory 設為 `dist`（進階設定見 [`docs/publishing/README.md`](docs/publishing/README.md)）。
 
 ---
 
